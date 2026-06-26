@@ -29,7 +29,7 @@ A Model Context Protocol (MCP) server providing comprehensive Azure FinOps capab
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/AZ_FinOps_MCP.git
+git clone https://github.com/TechParadise-Lab/AZ_FinOps_MCP.git
 cd AZ_FinOps_MCP
 
 # Create virtual environment
